@@ -35,3 +35,12 @@ projects:
     brief:
       zh: "展示暂停状态的项目卡片"
       en: "Demonstrating a paused project card"
+  - id: "005"
+    name:
+      zh: "Stock Lab"
+      en: "Stock Lab"
+    url: "https://stocklab.frankzh.top/"
+    status: "running"
+    brief:
+      zh: "登录后查看自选股、交易账本和研究报告。"
+      en: "Sign in to access watchlists, the trade ledger, and research reports."
