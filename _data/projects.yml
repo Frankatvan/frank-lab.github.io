@@ -53,3 +53,12 @@ projects:
     brief:
       zh: "使用 Casdoor 登录 Mac mini 工作台，按权限访问项目。"
       en: "Sign in with Casdoor to access authorized projects on the Mac mini."
+  - id: "007"
+    name:
+      zh: "极智语财 ERPNext"
+      en: "ERPNext"
+    url: "https://erpnext.frankzh.top/"
+    status: "running"
+    brief:
+      zh: "使用 Casdoor 登录 ERPNext 门户，按权限访问工作台或只读报表。"
+      en: "Sign in with Casdoor to access the workspace or read-only reports."
