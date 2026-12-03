@@ -44,3 +44,12 @@ projects:
     brief:
       zh: "登录后查看自选股、交易账本和研究报告。"
       en: "Sign in to access watchlists, the trade ledger, and research reports."
+  - id: "006"
+    name:
+      zh: "CFO 工作台"
+      en: "CFO Workbench"
+    url: "https://cfo.frankzh.top/"
+    status: "running"
+    brief:
+      zh: "使用 Casdoor 登录 Mac mini 工作台，按权限访问项目。"
+      en: "Sign in with Casdoor to access authorized projects on the Mac mini."
